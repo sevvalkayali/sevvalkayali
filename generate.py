@@ -8,13 +8,12 @@ import sys
 import urllib.request
 from html import escape
 
-# ====== SADECE BU BOLUMU DUZENLE ======
 USERNAME = "sevvalkayali"
 LOG = [  # (etiket, metin) - en ustteki HEAD olur
     ("now", "IT & Software Dev · Workflow & APIs"),
     ("game", "cozy mystery game (in progress)"),
     ("stack", "C# · SQL · Python · PHP, Unity, Postman (beginner)"),
-    ("honors", "TÜBİTAK project coordinator · 3rd in department"),
+    ("honors", "TÜBİTAK project coordinator · graduated as 3rd in department"),
     ("abroad", "Erasmus+ Cybersecurity & CCNA · UITM Rzeszów, PL"),
     ("edu", "Information Systems Eng. · Burdur MAKÜ"),
     ("init", "Alaşehir Science High School"),
