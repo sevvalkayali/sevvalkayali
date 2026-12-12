@@ -63,8 +63,11 @@ def fetch():
     cal = u["contributionsCollection"]["contributionCalendar"]
     langs = {}
     for repo in u["repositories"]["nodes"]:
-        for e in repo["languages"]["edges"]:
-            langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
+        edges = repo["languages"]["edges"]
+        total = sum(e["size"] for e in edges)
+        main = {e["node"]["name"]: e["size"] / total for e in edges if e["size"] >= total * 0.10}
+        for name, share in main.items():  # her repo esit agirlikta
+            langs[name] = langs.get(name, 0) + share / sum(main.values())
     return {
         "days": [(d["date"], d["contributionCount"]) for w in cal["weeks"] for d in w["contributionDays"]],
         "total": cal["totalContributions"],
