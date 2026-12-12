@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sevvalkayali/sevvalkayali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### sevvalkayali@github ~ $ ./contributions.sh
+<img src="assets/contributions.svg" width="100%" alt="Contribution graph">
 
-Here are some ideas to get you started:
+<br><br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### sevvalkayali@github ~ $ whoami
+<img src="assets/portrait.svg" width="39%" alt="Dot portrait"> <img src="assets/gitlog.svg" width="59%" alt="Introduction as a git log">
+
+<br><br>
+
+### sevvalkayali@github ~ $ htop
+<img src="assets/stats.svg" width="100%" alt="Languages and GitHub stats">
+
+</div>
